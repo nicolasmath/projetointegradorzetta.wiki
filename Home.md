@@ -33,19 +33,3 @@ A **Tatuapé Cloud & Security** é uma empresa de serviços gerenciados (MSP) fi
 - 🔀 **VLANs + CIDR** — Segmentação lógica de rede
 
 ---
-
-## 📅 Status Geral do Projeto
-
-| UC | Descrição | Status |
-|----|-----------|--------|
-| UC-1 | Eletricidade Básica | ✅ Concluído |
-| UC-3 | Manutenção de Computadores | ✅ Concluído |
-| UC-5 | Instalação de Redes Locais | 🔄 Em Andamento |
-| UC-6 | Manutenção de Redes Locais | 🔄 Em Andamento |
-| UC-7 | Instalação e Config. de SO de Redes | 🔄 Em Andamento |
-| UC-9 | Desenvolvendo Algoritmos | 📌 A Fazer |
-| UC-8 | Projeto Integrador (Entrega Final) | 📌 A Fazer |
-
----
-
-*Aprovação Técnica: Diretoria de Tecnologia — Tatuapé Cloud & Security | Coordenação Pedagógica — Redes de Computadores*
