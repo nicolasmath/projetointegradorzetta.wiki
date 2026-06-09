@@ -40,6 +40,8 @@ Rafael e Levy | Engenheiro de Redes (Topologias e Packet Tracer)
 | Access Point (Wi-Fi) | 192.168.20.60 |
 | Estações de Trabalho | DHCP — .100 a .200 |
 
+![alt](https://github.com/nicolasmath/projetointegrador-hair-hi-tech/blob/main/cen%C3%A1rio.png)
+
 ---
 
 *Senac Tatuapé — Redes de Computadores*
