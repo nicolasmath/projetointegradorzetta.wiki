@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Sobre o Setor</h1>
 <p><a href="https://github.com/nicolasmath/projetointegrador-hair-hi-tech/wiki" target="_blank">← Home</a></p>
 <hr>
 <h2>Zetta — Suporte Técnico</h2>
