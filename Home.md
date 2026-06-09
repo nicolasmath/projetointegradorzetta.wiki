@@ -38,19 +38,6 @@ Documentação técnica do Projeto Integrador de implantação de infraestrutura
 
 ---
 
-## Páginas
-
-- [[Sobre a Empresa](https://claude.ai/chat/Sobre-a-Empresa)](Sobre-a-Empresa)
-- [[Endereçamento e Topologia](https://claude.ai/chat/Enderecamento-e-Topologia)](Enderecamento-e-Topologia)
-- [[Windows Server — AD, DNS, DHCP e GPO](https://claude.ai/chat/Windows-Server)](Windows-Server)
-- [[Linux Server — GLPI](https://claude.ai/chat/Linux-GLPI)](Linux-GLPI)
-- [[Linux Server — Web e Wiki](https://claude.ai/chat/Linux-Web)](Linux-Web)
-- [[Rede Wi-Fi e Access Point](https://claude.ai/chat/Rede-WiFi)](Rede-WiFi)
-- [[Impressora Compartilhada](https://claude.ai/chat/Impressora)](Impressora)
-- [[Estrutura do Repositório](https://claude.ai/chat/Repositorio)](Repositorio)
-
-
-
 ## Ambiente em resumo
 
 | Equipamento / Serviço | IP |
