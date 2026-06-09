@@ -26,16 +26,6 @@ Nicolas e Anna | Scrum Master & Sysadmin Windows (AD, DNS, DHCP, GPO)
 Gabriel M. e Sara | Sysadmin Linux & DevOps (Web, Banco de Dados, GLPI)
 Rafael e Levy | Engenheiro de Redes (Topologias e Packet Tracer)
 
-
-<hr>
-<p><em>Senac Tatuapé — Redes de Computadores</em></p></body></html><!--EndFragment-->
-</body>
-</html># Zetta — Projeto Integrador
-
-> *Soluções tecnológicas e suporte em TI.*
-
-Documentação técnica do Projeto Integrador de implantação de infraestrutura de TI, desenvolvido pelos alunos do curso de Redes de Computadores — Senac Tatuapé.
-
 ---
 
 ## Ambiente em resumo
