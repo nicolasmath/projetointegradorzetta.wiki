@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Sobre o Setor</h1>
-<p><a href="https://claude.ai/chat/Home">← Home</a></p>
+<p><a href="https://github.com/nicolasmath/projetointegrador-hair-hi-tech/wiki">← Home</a></p>
 <hr>
 <h2>Zetta — Suporte Técnico da Hair Hi-Tech</h2>
 <p>A <strong>Zetta</strong> é o setor de suporte técnico e informática da <strong>Hair Hi-Tech</strong>. Para fins do Projeto Integrador, o setor foi estruturado com identidade própria, simulando a operação de um time interno de TI responsável por toda a infraestrutura tecnológica da empresa.</p>
