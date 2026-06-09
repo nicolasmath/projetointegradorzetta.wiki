@@ -5,7 +5,7 @@
 <hr>
 <h2>Zetta — Suporte Técnico</h2>
 <p>A <strong>Zetta</strong> é o setor de suporte técnico e informática. Para fins do Projeto Integrador, o setor foi estruturado com identidade própria, simulando a operação de um time interno de TI responsável por toda a infraestrutura tecnológica da empresa.</p>
-<p>Na prática, a Zetta cuida de tudo que envolve tecnologia dentro da Hair Hi-Tech: instalação e manutenção de redes, servidores, estações de trabalho, impressoras, sistema de chamados e acesso sem fio.</p>
+<p>Na prática, a Zetta cuida de tudo que envolve tecnologia: instalação e manutenção de redes, servidores, estações de trabalho, impressoras, sistema de chamados e acesso sem fio.</p>
 <hr>
 <h2>Equipe do Projeto (Zetta)</h2>
 
