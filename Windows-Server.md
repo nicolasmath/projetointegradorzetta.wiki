@@ -1,6 +1,4 @@
 
-[[← Home](https://github.com/nicolasmath/projetointegrador-hair-hi-tech/wiki)]
-
 **Responsáveis:** Nicolas e Anna  
 **IP:** 192.168.20.10  
 **Sistema Operacional:** Windows Server 2025
