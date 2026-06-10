@@ -4,6 +4,9 @@
 <strong>Ferramenta:</strong> Cisco Packet Tracer<br>
 <strong>Subrede:</strong> 192.168.20.0/24</p>
 <hr>
+
+![alt](https://github.com/nicolasmath/projetointegradorzetta/blob/main/Topologia.png)
+
 <h2>Plano de Endereçamento IP</h2>
 
 Equipamento / Serviço | IP | Interface | Função
