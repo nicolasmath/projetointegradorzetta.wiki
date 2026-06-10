@@ -8,7 +8,7 @@
 <hr>
 <h2>Páginas</h2>
 <ul>
-<li><a href="https://claude.ai/chat/Sobre-a-Empresa">Sobre a Empresa</a></li>
+<li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/Sobre">Sobre a Empresa</a></li>
 <li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/Endere%C3%A7amento-e-Topologia">Endereçamento e Topologia</a></li>
 <li><a href="https://claude.ai/chat/Windows-Server">Windows Server — AD, DNS, DHCP e GPO</a></li>
 <li><a href="https://claude.ai/chat/Linux-GLPI">Linux Server — GLPI</a></li>
