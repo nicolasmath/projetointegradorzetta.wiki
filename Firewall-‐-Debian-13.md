@@ -118,12 +118,14 @@ nft list ruleset
 **Arquivo:** `/etc/dnsmasq.conf`
  
 ```
+# LAN
 interface=enp0s31f6
 bind-interfaces
  
-# DNS upstream
+# DNS
 server=8.8.8.8
-server=1.1.1.1
+server=8.8.4.4
+cache-size=1000
 ```
  
 Habilitar e aplicar:
