@@ -98,7 +98,12 @@ table inet filter {
                 iif "enp0s31f6" tcp dport 19999 accept;
         }
         chain forward {
-                type filter hook forward priority filter; policy accept;
+                type filter hook forward priority filter; policy drop;
+                policy drop;
+                ct state established,related accept;
+                iif "enp0s31f6" tcp dport 53 ip daddr != 192.168.32.1 drop;
+                iif "enp0s31f6" udp dport 53 ip daddr != 192.168.32.1 drop;
+                iif "enp0s31f6" oif "enp4s0" ip protocol tcp tcp dport {80, 443} accept;
         }
         chain output {
                 type filter hook output priority filter; policy accept;
@@ -123,7 +128,7 @@ nft list ruleset
  
 ---
  
-## 5. DNS — dnsmasq
+## 5. DNS — dnsmasq | Blacklist
  
 **Arquivo:** `/etc/dnsmasq.conf`
  
@@ -136,8 +141,20 @@ bind-interfaces
 server=8.8.8.8
 server=8.8.4.4
 cache-size=1000
+
+# Blacklist
+domain-needed
+conf-file=/etc/dnsmasq.d/blacklist.conf
 ```
- 
+
+**Arquivo:** `/etc/dnsmasq.d/blacklist.conf`
+
+```
+# Lista negra (proibidos)
+address=/netflix.com/0.0.0.0
+address=/facebook.com/0.0.0.0
+```
+
 Habilitar e aplicar:
  
 ```bash
@@ -178,8 +195,6 @@ ping -c 3 192.168.20.1
 # Ver regras ativas do firewall
 nft list ruleset
  
-# Ver concessões DHCP ativas
-cat /var/lib/misc/dnsmasq.leases
 ```
  
 ### No Windows Server
