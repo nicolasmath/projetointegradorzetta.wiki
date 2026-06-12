@@ -85,7 +85,16 @@ flush ruleset
  
 table inet filter {
         chain input {
-                type filter hook input priority filter; policy accept;
+                type filter hook input priority filter; policy drop;
+                policy drop;
+                iif "lo" accept;
+                ct state established,related accept;
+                iif "enp0s31f6" ip protocol icmp icmp type echo-request accept;
+                iif "enp4s0" tcp dport 22 accept;
+                iif "enp0s31f6" tcp dport 22 accept;
+                iif "enp0s31f6" tcp dport 53 accept;
+                iif "enp0s31f6" udp dport 53 accept;
+                iif "enp0s31f6" udp dport 67 accept;
         }
         chain forward {
                 type filter hook forward priority filter; policy accept;
