@@ -95,6 +95,7 @@ table inet filter {
                 iif "enp0s31f6" tcp dport 53 accept;
                 iif "enp0s31f6" udp dport 53 accept;
                 iif "enp0s31f6" udp dport 67 accept;
+                iif "enp0s31f6" tcp dport 19999 accept;
         }
         chain forward {
                 type filter hook forward priority filter; policy accept;
