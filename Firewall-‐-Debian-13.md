@@ -131,7 +131,6 @@ cache-size=1000
 Habilitar e aplicar:
  
 ```bash
-systemctl enable dnsmasq
 systemctl restart dnsmasq
 ```
  
