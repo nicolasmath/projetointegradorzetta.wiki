@@ -34,7 +34,7 @@ Documentação técnica do Projeto Integrador desenvolvido pelo setor de **Supor
 | Deb-TC | 192.168.20.40 | MySQL + Tomcat |
 | Printer | 192.168.20.30 | Impressora compartilhada |
 | Access Point | 192.168.20.60 | Wi-Fi — Zetta |
-| Estações | DHCP .100–.200 | — |
+| Estações | 192.168.20.X | 100<=X<=200 |
  
 > **DNS de toda a rede:** 192.168.20.1 (Deb-FW / Firewall)
  
