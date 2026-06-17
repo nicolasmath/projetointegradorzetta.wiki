@@ -6,11 +6,11 @@ Documentação técnica do Projeto Integrador desenvolvido pelo setor de **Supor
 <hr>
 <h2>Páginas</h2>
 <ul>
-<li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/7.Sobre" target="_blank">Sobre a Empresa</a></li>
-<li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/2.Endere%C3%A7amento-e-Topologia" target="_blank">Endereçamento e Topologia</a></li>
-<li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/2.Endere%C3%A7amento-e-Topologia#:~:text=3.Firewall%20%E2%80%90%20Debian%2013" target="_blank">Firewall ‐ Debian 13</a></li>
-<li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/4.Windows-Server" target="_blank">Windows Server</a></li>
-<li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/5.Impressora-Compartilhada" target="_blank">Impressora Compartilhada</a></li>
+<li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/7.Sobre">Sobre a Empresa</a></li>
+<li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/2.Endere%C3%A7amento-e-Topologia">Endereçamento e Topologia</a></li>
+<li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/2.Endere%C3%A7amento-e-Topologia#:~:text=3.Firewall%20%E2%80%90%20Debian%2013">Firewall ‐ Debian 13</a></li>
+<li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/4.Windows-Server">Windows Server</a></li>
+<li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/5.Impressora-Compartilhada">Impressora Compartilhada</a></li>
 </ul>
 <hr>
 
@@ -28,15 +28,15 @@ Documentação técnica do Projeto Integrador desenvolvido pelo setor de **Supor
  
 | Servidor / Equipamento | IP | Função |
 |------------------------|----|--------|
-| Srv-FW-01 | 192.168.20.1 | Firewall / NAT / DNS |
-| Srv-DC-01 | 192.168.20.10 | Active Directory + DHCP |
-| Srv-APP-01 | 192.168.20.20 | GLPI + WordPress |
-| Srv-DB-01 | 192.168.20.40 | MySQL |
-| Impressora | 192.168.20.50 | Impressora compartilhada |
-| Access Point | 192.168.20.60 | Wi-Fi — Zetta_Corp |
+| Deb-FW | 192.168.20.1 | Firewall / NAT / DNS |
+| Win-SV | 192.168.20.10 | Active Directory + DHCP |
+| Deb-WP | 192.168.20.20 | GLPI + WordPress |
+| Deb-TC | 192.168.20.40 | MySQL + Tomcat |
+| Printer | 192.168.20.30 | Impressora compartilhada |
+| Access Point | 192.168.20.60 | Wi-Fi — Zetta |
 | Estações | DHCP .100–.200 | — |
  
-> **DNS de toda a rede:** 192.168.20.1 (Srv-FW-01 / dnsmasq)
+> **DNS de toda a rede:** 192.168.20.1 (Deb-FW / Firewall)
  
 ---
  
