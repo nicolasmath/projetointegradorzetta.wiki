@@ -66,7 +66,7 @@ String url  = "jdbc:mysql://192.168.20.40:3306/agenda?useTimezone=true&serverTim
 String user = "dba";
 String pass = "123@Senac";
 ```
-<img width="1000" height="500" alt="Agenda-DAO-Eclipse" src="https://github.com/nicolasmath/projetointegradorzetta/blob/main/agenda-dao-eclipse.png" />
+<img width="900" height="500" alt="Agenda-DAO-Eclipse" src="https://github.com/nicolasmath/projetointegradorzetta/blob/main/agenda-dao-eclipse.png" />
 
 > Substituir o IP pelo endereço real do servidor MySQL no ambiente. Salvar com **Ctrl+Shift+S** (Save All).
  
