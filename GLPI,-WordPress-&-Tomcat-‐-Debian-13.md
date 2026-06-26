@@ -100,8 +100,6 @@ nano tomcat-users.xml
 Localizar o bloco comentado no final do arquivo e substituir pelo seguinte, **antes** da tag `</tomcat-users>`:
  
 ```xml
-<role rolename="manager-gui"/>
-<role rolename="admin-gui"/>
 <user username="admin"
       password="123@senac"
       roles="manager-gui, admin-gui"/>
