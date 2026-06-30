@@ -37,5 +37,3 @@ Diretoria
 ```
 
 ---
-
-*Senac Tatuapé — Redes de Computadores*
