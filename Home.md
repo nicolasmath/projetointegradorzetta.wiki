@@ -43,5 +43,3 @@ Documentação técnica do Projeto Integrador desenvolvido pelo setor de **Supor
 > **DNS de toda a rede:** 192.168.20.1 (Deb-FW / Firewall)
  
 ---
- 
-*Senac Tatuapé — Redes de Computadores*
