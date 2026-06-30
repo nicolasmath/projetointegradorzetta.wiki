@@ -33,9 +33,9 @@ Documentação técnica do Projeto Integrador desenvolvido pelo setor de **Supor
 | Servidor / Equipamento | IP | Função |
 |------------------------|----|--------|
 | Deb-FW | 192.168.20.1 | Firewall / NAT / DNS |
+| Deb-FW | -| GLPI + WordPress |
+| Deb-FW | -| MySQL + Tomcat |
 | Win-SV | 192.168.20.10 | Active Directory + DHCP |
-| Deb-FW | 192.168.20.20 | GLPI + WordPress |
-| Deb-FW | 192.168.20.40 | MySQL + Tomcat |
 | Printer | 192.168.20.30 | Impressora compartilhada |
 | Access Point | 192.168.20.60 | Wi-Fi — Zetta |
 | Estações | 192.168.20.X (100<=X<=200) | - |
