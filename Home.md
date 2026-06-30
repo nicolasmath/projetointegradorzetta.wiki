@@ -7,10 +7,14 @@ Documentação técnica do Projeto Integrador desenvolvido pelo setor de **Supor
 <h2>Páginas</h2>
 <ul>
 <li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/7.Sobre">Sobre a Empresa</a></li>
+<li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/2.Infraestrutura-Geral">Infraestrutura Geral</a></li>
 <li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/2.Endere%C3%A7amento-e-Topologia">Endereçamento e Topologia</a></li>
 <li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/2.Endere%C3%A7amento-e-Topologia#:~:text=3.Firewall%20%E2%80%90%20Debian%2013">Firewall ‐ Debian 13</a></li>
+<li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/5.-Java-%E2%80%90-Tomcat-e-MySQL-%E2%80%90-Debian-13">Java ‐ Tomcat e MySQL ‐ Debian 13</a></li>
 <li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/4.Windows-Server">Windows Server</a></li>
 <li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/5.Impressora-Compartilhada">Impressora Compartilhada</a></li>
+<li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/8.GLPI,-WordPress-&-Tomcat-%E2%80%90-Debian-13">GLPI, WordPress & Tomcat ‐ Debian 13</a></li>
+<li><a href="https://github.com/nicolasmath/projetointegradorzetta/wiki/9.WordPress-%E2%80%94-Instala%C3%A7%C3%A3o-e-Configura%C3%A7%C3%A3o">WordPress — Instalação e Configuração</a></li>
 </ul>
 <hr>
 
