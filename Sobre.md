@@ -35,3 +35,7 @@ Diretoria
         ├── Analistas de Infraestrutura
         └── Helpdesk
 ```
+
+---
+
+*Senac Tatuapé — Redes de Computadores*
